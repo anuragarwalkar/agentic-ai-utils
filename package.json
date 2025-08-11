@@ -1,0 +1,24 @@
+{
+  "name": "agentic-ai-utils",
+  "version": "1.0.0",
+  "description": "Demo agentic ai utils",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anuragarwalkar/agentic-ai-utils.git"
+  },
+  "keywords": [
+    "ai",
+    "agentic",
+    "utils"
+  ],
+  "author": "Anurag Arwalkar",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/anuragarwalkar/agentic-ai-utils/issues"
+  },
+  "homepage": "https://github.com/anuragarwalkar/agentic-ai-utils#readme"
+}
